@@ -1,0 +1,12 @@
+﻿AllocConsole
+
+RegisterWindowMessage
+
+GetModuleHandle
+GetCurrentThread
+
+DetourRestoreAfterWith
+DetourTransactionBegin
+DetourUpdateThread
+DetourAttach
+DetourTransactionCommit

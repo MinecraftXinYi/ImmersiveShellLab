@@ -1,0 +1,8 @@
+﻿namespace ManagedImmersiveShellApi.ABI;
+
+public enum PROCESS_UI_FLAGS
+{
+    PROCESS_UIF_NONE,
+    PROCESS_UIF_AUTHORING_MODE,
+    PROCESS_UIF_RESTRICTIONS_DISABLED
+}

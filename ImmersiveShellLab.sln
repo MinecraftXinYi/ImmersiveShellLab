@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11512.155
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManagedImmersiveShellApi", "ManagedImmersiveShellApi\ManagedImmersiveShellApi.csproj", "{984F0376-90BC-43CE-8D02-F30C2FF22A0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImmersiveShellAdapter", "ImmersiveShellAdapter\ImmersiveShellAdapter.csproj", "{8FFEFED2-21D4-4ED8-9C1B-40354C7D22B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomImrsivShellHost", "CustomImrsivShellHost\CustomImrsivShellHost.csproj", "{791C4E60-D522-46F5-AB1B-8D01D0F3E143}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{984F0376-90BC-43CE-8D02-F30C2FF22A0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{984F0376-90BC-43CE-8D02-F30C2FF22A0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{984F0376-90BC-43CE-8D02-F30C2FF22A0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{984F0376-90BC-43CE-8D02-F30C2FF22A0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FFEFED2-21D4-4ED8-9C1B-40354C7D22B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FFEFED2-21D4-4ED8-9C1B-40354C7D22B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FFEFED2-21D4-4ED8-9C1B-40354C7D22B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FFEFED2-21D4-4ED8-9C1B-40354C7D22B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Debug|Any CPU.Build.0 = Debug|x64
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Debug|Any CPU.Deploy.0 = Debug|x64
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Release|Any CPU.ActiveCfg = Release|x64
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Release|Any CPU.Build.0 = Release|x64
+		{791C4E60-D522-46F5-AB1B-8D01D0F3E143}.Release|Any CPU.Deploy.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F988B026-8B78-4F7F-AAAD-672A4B327D88}
+	EndGlobalSection
+EndGlobal
